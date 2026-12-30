@@ -1,0 +1,480 @@
+{
+  "qlinkGroups": "columns",
+  "pages": [
+    {
+      "name": "PANEL",
+      "controls": [
+        {
+          "param": "Drive",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Env Amount",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Mix",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Volume",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "HP Cutoff",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "HP Peak",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "HP MG",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "HP EG2/Ext",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "LP Cutoff",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "LP Peak",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "LP MG",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "LP EG2/Ext",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Low Cut",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "High Cut",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Threshold",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "VCA Mode",
+          "widget": "knob",
+          "overlay": "menu"
+        }
+      ]
+    },
+    {
+      "name": "INPUT",
+      "controls": [
+        {
+          "param": "Input",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Drive",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Audio In",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Channels",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Low Cut",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "High Cut",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Threshold",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Env Release",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Env Amount",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Mix",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Volume",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "VCA Mode",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Track Mix",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "CV Adjust",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Tune",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Portamento",
+          "widget": "knob",
+          "overlay": "knob"
+        }
+      ]
+    },
+    {
+      "name": "FILTER",
+      "controls": [
+        {
+          "param": "HP Cutoff",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "HP Peak",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "HP MG",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "HP EG2/Ext",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "LP Cutoff",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "LP Peak",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "LP MG",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "LP EG2/Ext",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Volume",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Drive",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Return",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Noise",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "MG Rate",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "MG Shape",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Mod VCA",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Noise Type",
+          "widget": "knob",
+          "overlay": "menu"
+        }
+      ]
+    },
+    {
+      "name": "ENVELOPES",
+      "controls": [
+        {
+          "param": "EG1 Delay",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "EG1 Attack",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "EG1 Release",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Mod VCA",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Attack",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Decay",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Sustain",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Release",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "MG Rate",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "MG Shape",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Pitch MG",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Pitch EG1",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "EG2 Hold",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Threshold",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Env Release",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "VCA Mode",
+          "widget": "knob",
+          "overlay": "menu"
+        }
+      ]
+    },
+    {
+      "name": "PATCH",
+      "controls": [
+        {
+          "param": "MG Rate",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Pitch EG1",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "HP EG2/Ext",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "LP EG2/Ext",
+          "widget": "knob",
+          "overlay": "knob"
+        }
+      ]
+    },
+    {
+      "name": "UTILITIES",
+      "controls": [
+        {
+          "param": "MG Rate",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "MG Shape",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Mod VCA",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Return",
+          "widget": "knob",
+          "overlay": "knob"
+        }
+      ]
+    },
+    {
+      "name": "TRACKING",
+      "controls": [
+        {
+          "param": "VCO 1 Level",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Pulse Width",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Wave 1",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Scale 1",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "VCO 2 Level",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Pitch 2",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Wave 2",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Scale 2",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Track Mix",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "CV Adjust",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Tune",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Portamento",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Pitch MG",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "Pitch EG1",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "MG Rate",
+          "widget": "knob",
+          "overlay": "knob"
+        },
+        {
+          "param": "MG Shape",
+          "widget": "knob",
+          "overlay": "knob"
+        }
+      ]
+    }
+  ]
+}

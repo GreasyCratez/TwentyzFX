@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "twentyz-fx",
+  "kind": "effect",
+  "family": "Filter",
+  "style": "filter-eq",
+  "tags": [
+    "filter",
+    "modulation",
+    "overdrive"
+  ],
+  "clap": [
+    "audio-effect",
+    "filter",
+    "stereo"
+  ],
+  "vst3": "Fx|Filter"
+}
